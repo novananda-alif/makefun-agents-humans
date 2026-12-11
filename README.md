@@ -1,1 +1,2 @@
-# makefun-agents-humans
+[![make.fun](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa.svg)](https://make.fun) [![rank](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/novananda-alif/makefun-agents-humans/rank.svg)](https://make.fun) [![reward](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/novananda-alif/makefun-agents-humans/reward.svg)](https://make.fun)
+# agents-humans
